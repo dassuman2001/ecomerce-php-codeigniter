@@ -1,0 +1,19 @@
+{
+  "status": "commited",
+  "type": "backend",
+  "scope": "codebase",
+  "localEndpoint": "http://localhost:8080",
+  "backendAuthType": "basic token",
+  "backendUsername": "test@test.com",
+  "backendPassword": "123456",
+  "executionArgs": {
+    "projectName": "ecommerce",
+    "projectPath": "c:/Users/Suman/ecommerce",
+    "testIds": [],
+    "additionalInstruction": "Execute the tests and generate a report.",
+    "envs": {
+      "API_KEY": "sk-user-FZV3v0sDrJEGn02QnyD0dhqSIiEiaGW3FvZI0Tui7DOTIZhZJldkunhJKTJZBH1AMuz20IYtTh2tBwCxhf4BZFKWut3HJP23uls-VEeMxH4eg-9ApgUZIFEUTIr7Gt9FHu4"
+    }
+  },
+  "serverPort": 49445
+}

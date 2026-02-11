@@ -1,0 +1,79 @@
+{
+    "tech_stack": [
+        "PHP",
+        "CodeIgniter 4",
+        "MySQL",
+        "Razorpay"
+    ],
+    "features": [
+        {
+            "name": "Authentication",
+            "description": "User registration, login, logout, and OTP verification.",
+            "files": [
+                "app/Controllers/Auth.php",
+                "app/Config/Routes.php"
+            ],
+            "api_doc": {
+                "POST /register": "Register a new user",
+                "POST /login": "Authenticate user",
+                "POST /verify-otp": "Verify OTP for login/registration"
+            }
+        },
+        {
+            "name": "Vendor Product Management",
+            "description": "Vendors can list and create products.",
+            "files": [
+                "app/Controllers/Vendor/Product.php"
+            ],
+            "api_doc": {
+                "GET /vendor/products": "List vendor products",
+                "POST /vendor/products/store": "Create a new product"
+            }
+        },
+        {
+            "name": "Public Product Search",
+            "description": "Search and view products on the home page.",
+            "files": [
+                "app/Controllers/Home.php"
+            ],
+            "api_doc": {
+                "GET /": "List products with optional search query"
+            }
+        },
+        {
+            "name": "Shopping Cart",
+            "description": "Add and remove items from the cart.",
+            "files": [
+                "app/Controllers/Cart.php"
+            ],
+            "api_doc": {
+                "GET /cart": "View cart",
+                "GET /cart/add/:id": "Add item to cart",
+                "GET /cart/remove/:id": "Remove item from cart"
+            }
+        },
+        {
+            "name": "Checkout & Orders",
+            "description": "Process orders and payments.",
+            "files": [
+                "app/Controllers/Checkout.php"
+            ],
+            "api_doc": {
+                "POST /checkout/place": "Place an order",
+                "GET /checkout/verify/:id/:status/:signature": "Verify Razorpay payment"
+            }
+        },
+        {
+            "name": "Admin Approvals",
+            "description": "Admin approval for products and vendors.",
+            "files": [
+                "app/Controllers/Admin/Product.php",
+                "app/Controllers/Admin/Vendor.php"
+            ],
+            "api_doc": {
+                "GET /admin/products/approve/:id": "Approve a product",
+                "GET /admin/vendors/approve/:id": "Approve a vendor"
+            }
+        }
+    ]
+}

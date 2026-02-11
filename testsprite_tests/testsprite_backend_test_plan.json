@@ -1,0 +1,52 @@
+[
+  {
+    "id": "TC001",
+    "title": "user registration with unique email and password hashing",
+    "description": "Test the user registration endpoint to ensure that it accepts unique email addresses, securely hashes passwords, and rejects duplicate emails."
+  },
+  {
+    "id": "TC002",
+    "title": "user login with valid and invalid credentials",
+    "description": "Verify the login endpoint authenticates users with correct credentials and denies access with invalid credentials."
+  },
+  {
+    "id": "TC003",
+    "title": "otp verification for login and registration",
+    "description": "Test the OTP verification endpoint to confirm it correctly validates OTPs for both login and registration flows."
+  },
+  {
+    "id": "TC004",
+    "title": "vendor product creation with image file validation and pending status",
+    "description": "Ensure vendors can create products with valid image uploads, and that new products are marked as pending approval."
+  },
+  {
+    "id": "TC005",
+    "title": "vendor product listing retrieval",
+    "description": "Test that vendors can retrieve a list of their products via the vendor products endpoint."
+  },
+  {
+    "id": "TC006",
+    "title": "public product search with xss and sql injection prevention",
+    "description": "Verify the public product search endpoint properly escapes inputs to prevent XSS and SQL injection attacks."
+  },
+  {
+    "id": "TC007",
+    "title": "shopping cart add and remove item functionality",
+    "description": "Test adding and removing items from the shopping cart and verify the cart contents update accordingly."
+  },
+  {
+    "id": "TC008",
+    "title": "order placement with server side total validation and stock control",
+    "description": "Ensure the order placement endpoint calculates order totals server-side, checks stock availability, and processes orders correctly."
+  },
+  {
+    "id": "TC009",
+    "title": "razorpay payment verification with signature validation",
+    "description": "Test the payment verification endpoint to confirm Razorpay payment signatures are validated and order statuses updated to paid."
+  },
+  {
+    "id": "TC010",
+    "title": "admin approval of vendors and products with error handling",
+    "description": "Verify admin endpoints for approving vendors and products handle valid approvals and return 404 errors for invalid identifiers."
+  }
+]

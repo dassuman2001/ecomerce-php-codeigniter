@@ -1,0 +1,10 @@
+Starting HTTP Verification...
+Testing http://localhost:8080/ ... [PASS] Code 200
+       [PASS] Found content: 'Welcome to Our Marketplace'
+Testing http://localhost:8080/login ... [PASS] Code 200
+       [PASS] Found content: 'Login'
+Testing http://localhost:8080/register ... [PASS] Code 200
+       [PASS] Found content: 'Register'
+Testing http://localhost:8080/admin/dashboard ... [PASS] Code 302
+Testing http://localhost:8080/vendor/dashboard ... [PASS] Code 302
+HTTP Verification Complete.
